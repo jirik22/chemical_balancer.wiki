@@ -2,6 +2,11 @@
 Chemical balancer je program vyčíslující libovolné chemické rovnice. Interakce s programem probíhá přes příkazový řádek. 
 
 ### Spuštění programu
+Pro spuštění Pythonu je potřeba mít nainstalovanou jeho aktuální verzi. Doporučuje se stáhnout a nainstalovat Python z oficiálních stránek [python.org](https://www.python.org/downloads/) nebo použít správce balíčků jako [Anaconda](https://www.anaconda.com/download). Po instalaci lze Python spustit v terminálu nebo příkazovém řádku příkazem `python` (nebo `python3`, pokud je třeba rozlišit verzi). Pro instalaci knihovny SciPy je vhodné použít správce balíčků pip, což provedete příkazem:
+
+`pip install scipy`
+Po úspěšné instalaci knihoven lze spustit program ze souboru `main.py`
+
 ### Stručný popis řešení
 Program načte vstupní rovnici, oddělí reaktanty a produkty, určí počet jednotlivých prvků v molekulách vstupujících a vystupujících z reakce. Z počtů prvků v jednotlivých molekulách je vytvořena soustava lineárních rovnic reprezentována maticí. Výpočtem jádra matice jsou získány poměry molekul vstupujících a vystupujících z reakce. Za stechiometrické koeficienty jsou označeny nejmenší nesoudělné poměry.
 

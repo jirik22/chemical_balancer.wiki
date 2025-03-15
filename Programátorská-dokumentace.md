@@ -20,7 +20,7 @@ Tento program vyčísluje chemické rovnice pomocí maticového pořádku a hled
 
 4. **Vyčíslení rovnice**
    - Funkce `balance_equation()` sestaví soustavu rovnic reprezentovanou maticí, kde každý řádek matice odpovídá jednomu prvku a každý sloupec 
-     jednésloučenině z rovnice. 
+     jedné sloučenině z rovnice. 
    - Přičemž hodnota na pozici i,j je definována jako počet prvků v dané sloučenině, hodnota je záporná pro produkty.
    - Například pro vstupní rovnici `N2 + H2 = NH3` bude sestavena matice
 
@@ -38,13 +38,5 @@ Tento program vyčísluje chemické rovnice pomocí maticového pořádku a hled
 6. **Hlavní funkce `main(inp: str) -> str`**
    - Postupně zavolá všechny předchozí funkce a vrátí vyčíslenou rovnici.
 
-## Použití
-Program lze spustit s libovolnou chemickou rovnicí jako vstupem:
-```python
-inp = "MnO2 + OH + Cu = H + MnO4 + Cu"
-out = main(inp)
-print(out)
-```
-Výsledek bude vyčíslená chemická rovnice se správnými koeficienty.
 
 

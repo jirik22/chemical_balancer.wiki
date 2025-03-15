@@ -1,5 +1,10 @@
 ## Základní popis
-Chemical balancer je program vyčíslující libovolné chemické rovnice. 
+Program Chemical balancer vyčísluje libovolné chemické rovnice. 
+Chemické rovnice popisují průběh chemických dějů, při nichž ze vstupních látek vznikají látky nové. Obecně můžeme chemickou rovnici zapsat ve tvaru:
+
+$$\ce{aA + bB -> cC + dD} $$
+
+Kde _A, B_ jsou reaktanty _C, D_ produkty a _a,b,c,d_ tzv. stechiometrické koeficienty. Vyčíslením rovnice rozumíme právě nalezení těchto stechiometrických koeficientů. Správné vyčíslení chemické rovnice vypadá tak, že během reakce v systému nevzniká ani nezaniká hmota.
 
 
 ## Spuštění programu
@@ -16,6 +21,6 @@ Chemická sloučenina je zadávána ve standartní notaci - koeficienty udávaj�
 Příklad komunikace s programem: 
 ```
 Enter a reaction:
-INP:  N2 + H2 = NH3
+IN:   N2 + H2 = NH3
 OUT:  N2 + 3H2 = 2NH3
 ```

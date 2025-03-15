@@ -3,7 +3,7 @@ Chemical balancer je program vyčíslující libovolné chemické rovnice.
 
 
 ## Spuštění programu
-Pro spuštění Pythonu je potřeba mít nainstalovanou jeho aktuální verzi. Doporučuje se stáhnout a nainstalovat Python z oficiálních stránek [python.org](https://www.python.org/downloads/) nebo použít správce balíčků jako [Anaconda](https://www.anaconda.com/download). Pro správný běh programu je potřeba mít na svém zařízení také nainstalovanou knihovnu [SciPy](https://scipy.org/install/).
+Pro spuštění Pythonu je potřeba mít nainstalovanou jeho aktuální verzi. Doporučuje se stáhnout a nainstalovat Python z oficiálních stránek [Python](https://www.python.org/downloads/), nebo použít správce balíčků jako [Anaconda](https://www.anaconda.com/download). Pro správný běh programu je potřeba mít na svém zařízení také nainstalovanou knihovnu [SciPy](https://scipy.org/install/).
 Po úspěšné instalaci knihoven lze spustit program ze souboru `main.py`
 
 ## Stručný popis řešení

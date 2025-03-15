@@ -1,5 +1,3 @@
-# Dokumentace k programu na vyčíslení chemických rovnic
-
 ## Popis programu
 Tento program vyčísluje chemické rovnice pomocí maticového pořádku a hledá nejmenší celočíselný poměr koeficientů. Používá knihovnu `scipy.linalg.null_space` k nalezení nulového prostoru matice koeficientů.
 

@@ -8,7 +8,7 @@ Kde _A, B_ jsou reaktanty _C, D_ produkty a _a,b,c,d_ tzv. stechiometrické koef
 
 
 ## Spuštění programu
-Pro spuštění Pythonu je potřeba mít nainstalovanou jeho aktuální verzi. Doporučuje se stáhnout a nainstalovat Python z oficiálních stránek [Python](https://www.python.org/downloads/), nebo použít správce balíčků jako [Anaconda](https://www.anaconda.com/download). Pro správný běh programu je potřeba mít na svém zařízení také nainstalovanou knihovnu [SciPy](https://scipy.org/install/).
+Pro spuštění programu je potřeba mít nainstalovanou aktuální verzi interpretu jazyka Python. Doporučuje se stáhnout a nainstalovat Python z oficiálních stránek [Python](https://www.python.org/downloads/). Pro správný běh programu je potřeba mít na svém zařízení také nainstalovanou knihovnu [SciPy](https://scipy.org/install/).
 Po úspěšné instalaci knihoven lze spustit program ze souboru `main.py`
 
 ## Stručný popis řešení

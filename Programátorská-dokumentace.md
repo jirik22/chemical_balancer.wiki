@@ -1,5 +1,5 @@
 ## Popis programu
-Tento program vyčísluje chemické rovnice pomocí maticového pořádku a hledá nejmenší celočíselný poměr koeficientů. Používá knihovnu `scipy.linalg.null_space` k nalezení nulového prostoru matice koeficientů.
+Tento program vyčísluje chemické rovnice popisující chemické reakce tak, aby se během reakce neztrácela ani negenerovala hmota. Používá knihovnu `scipy.linalg.null_space` k nalezení nulového prostoru matice koeficientů.
 
 ## Algoritmus programu
 1. **Rozdělení rovnice na levou a pravou stranu**
@@ -8,18 +8,18 @@ Tento program vyčísluje chemické rovnice pomocí maticového pořádku a hled
 
 2. **Parsování chemických vzorců**
    - Funkce `comp_to_dict()` převede chemický vzorec na slovník obsahující prvky a jejich počty atomů. Např. `H2O = {"H": 2, "O":1}`
-   - String hodnota sloučeniny je čtena postupně odzadu a postupně je měněna hodnota `exp`, která udává násobnost prvku který přijde. 
-   - Na násobnost májí hodnotu jak koeficienty přímo za značkou prvku, tak koeficienty za závorkami. 
+   - String hodnota sloučeniny je čtena postupně odzadu, přičemž se průběžně mění hodnota `exp`, která udává násobnost prvku který přijde. 
+   - Na násobnost májí vliv jak koeficienty přímo za značkou prvku, tak koeficienty za závorkami. 
    - Zvlášť jsou ošetřeny hydráty (sloučeniny typu CuSO4 * 5H2O)
    - Při nalezení značky prvku se do slovníku uloží hodnota exp pod klíčem odpovídajícím této značce.
    - Funkce `split_equation()` postupně zavolá funkci `comp_to_dict()` na všechny reaktanty a produkty.
-   - Následně zkontroluje, zda se na obou stranách vyskytují stejné prvky, pokud ne rovnici nelze vyčíslit a program skončí s chybou `ValueError: 
+   - Následně zkontroluje, zda se na obou stranách vyskytují stejné prvky, pokud ne, rovnici nelze vyčíslit a program skončí s chybou `ValueError: 
      Equation is unbalancable`.
 
 4. **Sestavení matice a nalezení jejího jádra**
    - Funkce `balance_equation()` sestaví soustavu rovnic reprezentovanou maticí, kde každý řádek matice odpovídá jednomu prvku a každý sloupec 
      jedné sloučenině z rovnice. 
-   - Přičemž hodnota na pozici i,j je definována jako počet prvků v dané sloučenině, hodnota je záporná pro produkty.
+   - Přičemž hodnota na pozici _(i,j)_ je definována jako počet prvků v dané sloučenině, hodnoty pro produkty reakce jsou záporné.
    - Například pro vstupní rovnici `N2 + H2 = NH3` bude sestavena matice
 
      $$ \begin{pmatrix} 0 & 2 & -3 \\ 
@@ -27,7 +27,7 @@ Tento program vyčísluje chemické rovnice pomocí maticového pořádku a hled
 
    - Pomocí funkce [`scipy.linalg.null_space()`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.null_space.html) je nalezeno jádro 
       matice.
-   - Následně je zkontrolováno, zda jádro matice je nenulové, pokud je nulové matici nelze vyčíslit a program skončí s chybou `ValueError: Equation is 
+   - Následně je zkontrolováno, zda jádro matice není prázdné, pokud prázdné je matici nelze vyčíslit a program skončí s chybou `ValueError: Equation is 
      unbalancable`
 
 5. **Nalezení nejmenšího celočíselného poměru**

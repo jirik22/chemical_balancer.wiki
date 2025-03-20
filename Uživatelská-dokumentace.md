@@ -1,5 +1,5 @@
 ## Základní popis
-Program Chemical balancer vyčísluje libovolné chemické rovnice. 
+Program vyčísluje libovolné chemické rovnice. 
 Chemické rovnice popisují průběh chemických dějů, při nichž ze vstupních látek vznikají látky nové. Obecně můžeme chemickou rovnici zapsat ve tvaru:
 
 $$\ce{aA + bB -> cC + dD} $$
